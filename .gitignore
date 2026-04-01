@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Output files
+tradability_scores.json
+tradability_scores.xlsx
+tradability_scores.html
